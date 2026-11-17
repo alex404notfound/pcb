@@ -1,0 +1,159 @@
+(kicad_symbol_lib (version 20241209) (generator "kicad_symbol_editor")
+(symbol "TPS7A2133PQWDRBRQ1"
+ (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+ (property "Reference" "U" (at 0 13.97 0)  (effects (font (size 1.27 1.27)) ))
+ (property "Value" "TPS7A2133PQWDRBRQ1" (at 0 11.43 0)  (effects (font (size 1.27 1.27)) ))
+ (property "Footprint" "pcb_power:TI_DRB0008J_VSON-8_3x3mm_P0.65mm_EP1.65x2.4mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27)) ))
+ (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps7a21-q1.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27)) ))
+ (property "Description" "3.3 V, 500 mA LDO; TI DRB0008J, 8-pin VSON plus grounded thermal pad" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27)) ))
+ (symbol "TPS7A2133PQWDRBRQ1_0_1" (rectangle (start -12.7 10.16) (end 12.7 -12.7) (stroke (width 0.254) (type default)) (fill (type background))))
+ (symbol "TPS7A2133PQWDRBRQ1_1_1"
+  (pin power_in line (at -17.78 5.08 0) (length 5.08) (name "IN" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))
+  (pin input line (at -17.78 0 0) (length 5.08) (name "EN" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+  (pin power_out line (at 17.78 5.08 180) (length 5.08) (name "OUT" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+  (pin passive line (at -10.16 -17.78 90) (length 5.08) (name "NC" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+  (pin passive line (at -7.62 -17.78 90) (length 5.08) (name "NC" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+  (pin passive line (at -5.08 -17.78 90) (length 5.08) (name "NC" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
+  (pin passive line (at -2.54 -17.78 90) (length 5.08) (name "NC" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
+  (pin power_in line (at 2.54 -17.78 90) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+  (pin passive line (at 7.62 -17.78 90) (length 5.08) (name "EP" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27)))))
+ ))
+
+(symbol "TPS552892RYQR"
+ (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+ (property "Reference" "U" (at 0 58.42 0)  (effects (font (size 1.27 1.27)) ))
+ (property "Value" "TPS552892RYQR" (at 0 55.88 0)  (effects (font (size 1.27 1.27)) ))
+ (property "Footprint" "pcb_power:TI_RYQ0021A_VQFN-HR-21_5x3mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27)) ))
+ (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps552892.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27)) ))
+ (property "Description" "Resistor-programmed four-switch buck-boost; 8 A typical average inductor limit; RYQ0021A" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27)) ))
+ (symbol "TPS552892RYQR_0_1" (rectangle (start -30.48 45.72) (end 30.48 -45.72) (stroke (width 0.254) (type default)) (fill (type background))))
+ (symbol "TPS552892RYQR_1_1" (pin power_in line (at -35.56 25.4 0) (length 5.08) (name "VIN" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27))))) (pin input line (at -35.56 12.7 0) (length 5.08) (name "EN/UVLO" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin power_out line (at -35.56 0 0) (length 5.08) (name "VCC" (effects (font (size 1.27 1.27)))) (number "18" (effects (font (size 1.27 1.27))))) (pin input line (at -35.56 -7.62 0) (length 5.08) (name "MODE" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin input line (at -35.56 -15.24 0) (length 5.08) (name "EXTVCC" (effects (font (size 1.27 1.27)))) (number "21" (effects (font (size 1.27 1.27))))) (pin input line (at -35.56 -22.86 0) (length 5.08) (name "DITH/SYNC" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))) (pin input line (at -35.56 -35.56 0) (length 5.08) (name "FSW" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27))))) (pin power_out line (at 35.56 25.4 180) (length 5.08) (name "VOUT" (effects (font (size 1.27 1.27)))) (number "11" (effects (font (size 1.27 1.27))))) (pin input line (at 35.56 15.24 180) (length 5.08) (name "ISP" (effects (font (size 1.27 1.27)))) (number "12" (effects (font (size 1.27 1.27))))) (pin input line (at 35.56 7.62 180) (length 5.08) (name "ISN" (effects (font (size 1.27 1.27)))) (number "13" (effects (font (size 1.27 1.27))))) (pin input line (at 35.56 -5.08 180) (length 5.08) (name "FB" (effects (font (size 1.27 1.27)))) (number "14" (effects (font (size 1.27 1.27))))) (pin output line (at 35.56 -15.24 180) (length 5.08) (name "COMP" (effects (font (size 1.27 1.27)))) (number "15" (effects (font (size 1.27 1.27))))) (pin output line (at 35.56 -25.4 180) (length 5.08) (name "CDC" (effects (font (size 1.27 1.27)))) (number "16" (effects (font (size 1.27 1.27))))) (pin open_collector line (at 35.56 -33.02 180) (length 5.08) (name "PG" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin open_collector line (at 35.56 -40.64 180) (length 5.08) (name "CC" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))) (pin passive line (at -25.4 50.8 270) (length 5.08) (name "BOOT1" (effects (font (size 1.27 1.27)))) (number "20" (effects (font (size 1.27 1.27))))) (pin passive line (at -12.7 50.8 270) (length 5.08) (name "SW1" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27))))) (pin passive line (at 12.7 50.8 270) (length 5.08) (name "SW2" (effects (font (size 1.27 1.27)))) (number "10" (effects (font (size 1.27 1.27))))) (pin passive line (at 25.4 50.8 270) (length 5.08) (name "BOOT2" (effects (font (size 1.27 1.27)))) (number "19" (effects (font (size 1.27 1.27))))) (pin power_in line (at -12.7 -50.8 90) (length 5.08) (name "PGND" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27))))) (pin power_in line (at 12.7 -50.8 90) (length 5.08) (name "AGND" (effects (font (size 1.27 1.27)))) (number "17" (effects (font (size 1.27 1.27)))))))
+
+(symbol "TPS73701DRBR"
+ (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+ (property "Reference" "U" (at 0 13.97 0)  (effects (font (size 1.27 1.27)) ))
+ (property "Value" "TPS73701DRBR" (at 0 11.43 0)  (effects (font (size 1.27 1.27)) ))
+ (property "Footprint" "pcb_power:TI_DRB0008A_VSON-8_3x3mm_P0.65mm_EP1.5x1.75mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27)) ))
+ (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps737.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27)) ))
+ (property "Description" "1 A adjustable LDO, set to 3.3 V; DRB0008A; pin 3 is FB" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27)) ))
+ (symbol "TPS73701DRBR_0_1" (rectangle (start -12.7 10.16) (end 12.7 -12.7) (stroke (width 0.254) (type default)) (fill (type background))))
+ (symbol "TPS73701DRBR_1_1"
+  (pin power_in line (at -17.78 5.08 0) (length 5.08) (name "IN" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))
+  (pin input line (at -17.78 0 0) (length 5.08) (name "EN" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+  (pin power_out line (at 17.78 5.08 180) (length 5.08) (name "OUT" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+  (pin no_connect line (at -10.16 -17.78 90) (length 5.08) (name "NC" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+  (pin input line (at 17.78 -5.08 180) (length 5.08) (name "FB" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+  (pin no_connect line (at -5.08 -17.78 90) (length 5.08) (name "NC" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
+  (pin no_connect line (at -2.54 -17.78 90) (length 5.08) (name "NC" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
+  (pin power_in line (at 2.54 -17.78 90) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+  (pin passive line (at 7.62 -17.78 90) (length 5.08) (name "EP" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27)))))
+ ))
+  (symbol "TPS565201DDCR"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 2.54 0 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Value" "TPS565201DDCR"
+      (at 0 -2.54 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Footprint" "Package_TO_SOT_SMD:TSOT-23-6"
+      (at 0 -5.08 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps565201.pdf"
+      (at 0 -7.62 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Description" "TI TPS565201, 4.5-17 V, 5 A synchronous buck; exact DDC pinout verified against SLVSE71"
+      (at 0 -10.16 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (symbol "TPS565201DDCR_0_1"
+      (rectangle
+        (start -10.16 -7.62)
+        (end 10.16 7.62)
+        (stroke (width 0.254) (type default))
+        (fill (type background))
+      )
+    )
+    (symbol "TPS565201DDCR_1_1"
+      (pin power_in line
+        (at 0 -10.16 90)
+        (length 2.54)
+        (name "GND"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "1"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_out line
+        (at 12.7 5.08 180)
+        (length 2.54)
+        (name "SW"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "2"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin power_in line
+        (at -12.7 5.08 0)
+        (length 2.54)
+        (name "VIN"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "3"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at 12.7 0 180)
+        (length 2.54)
+        (name "VFB"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "4"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin input line
+        (at -12.7 0 0)
+        (length 2.54)
+        (name "EN"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "5"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 12.7 -5.08 180)
+        (length 2.54)
+        (name "VBST"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "6"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+    )
+  )
+)

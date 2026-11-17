@@ -1,0 +1,41 @@
+# Publish only the current hardware package. Everything else stays local.
+/*
+!/.gitignore
+!/README.md
+!/design/
+!/gerbers/
+!/bom/
+!/images/
+
+# Allow only design source and its libraries.
+/design/**
+!/design/*.kicad_pro
+!/design/*.kicad_pcb
+!/design/*.kicad_sch
+!/design/fp-lib-table
+!/design/sym-lib-table
+!/design/symbols/
+!/design/symbols/*.kicad_sym
+!/design/footprints/
+!/design/footprints/*.pretty/
+!/design/footprints/*.pretty/*.kicad_mod
+
+# Allow only manufacturing outputs, the BOM and README pictures.
+/gerbers/**
+!/gerbers/*.gbr
+!/gerbers/*.gbrjob
+!/gerbers/*.drl
+!/gerbers/*.d356
+/bom/**
+!/bom/BOM.csv
+/images/**
+!/images/board-top.png
+!/images/board-bottom.png
+
+# Editor, OS and backup files are never part of the release.
+**/.DS_Store
+**/~$*
+**/*.kicad_prl
+**/*.lck
+**/*~
+**/*-backups/

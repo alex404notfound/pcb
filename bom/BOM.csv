@@ -1,0 +1,54 @@
+Designator,Quantity,Value,Manufacturer,MPN,Footprint,LCSC Part #,Catalog class,Datasheet
+"C1,C10",2,4.7uF,KEMET,C0805C475K4RACTU,Capacitor_SMD:C_0805_2012Metric,C7224519,Extended,https://search.kemet.com/component-documentation/download/specsheet/C0805C475K4RACTU
+"C2,C4,C5,C6,C7,C8,C9,C12,C14,C15,C18,C22,C24,C35,C38,C43,C46,C47,C49,C50,C51,C52,C53,C56,C57,C61,C63,C64,C65,C74,C75,C76,C77",33,100nF,Samsung Electro Mechanics,CL05B104KB54PNC,Capacitor_SMD:C_0402_1005Metric,C307331,Basic,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8554627388281098240
+"C3,C60,C62",3,10uF,Murata Electronics,GRM21BR71A106KA73L,Capacitor_SMD:C_0805_2012Metric,C117956,Extended,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588899137492832256
+"C11,C13,C39,C48,C54",5,1uF,YAGEO,CC0603KRX7R7BB105,Capacitor_SMD:C_0603_1608Metric,C106248,Extended,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8755241393705103360
+"C16,C17",2,2.2uF,KEMET,C0805C225J4RACTU,Capacitor_SMD:C_0805_2012Metric,,Procurement review,https://search.kemet.com/component-documentation/download/specsheet/C0805C225J4RACTU
+"C20,C21,C25,C26,C44,C45,C55,C73",8,22uF / 25V,Murata,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,C21397,Extended,https://www.murata.com/en-us/products/productdetail?partno=GRM32ER71E226KE15%23
+"C23,C42",2,100nF,YAGEO,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,C14663,Basic,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8667086713681608704
+C36,1,2.2uF,Murata,GRM21BR71E225KE11L,Capacitor_SMD:C_0805_2012Metric,C77081,Extended,https://www.murata.com/en-us/products/productdetail?partno=GRM21BR71E225KE11%23
+C37,1,10nF,FH Guangdong Fenghua Advanced Tech,0603B103K500NT,Capacitor_SMD:C_0603_1608Metric,C57112,Basic,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8770989338718937088
+"C40,C41",2,10uF,Samsung Electro Mechanics,CL32B106KBJNNNE,Capacitor_SMD:C_1210_3225Metric,C138687,Extended,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588899821826813952
+"C58,C59",2,10pF,Samsung Electro Mechanics,CL10C100JB8NNNC,Capacitor_SMD:C_0603_1608Metric,C1634,Basic,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707028648091648
+C66,1,1nF,Murata Electronics,GRM1885C1H102JA01D,Capacitor_SMD:C_0603_1608Metric,C77026,Extended,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588907605159268352
+D1,1,SMBJ9.0A,Littelfuse,SMBJ9.0A,Diode_SMD:D_SMB,,Exact Littelfuse required; source via DigiKey or Mouser,https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diodes/littelfuse_tvs_diode_smbj_datasheet.pdf.pdf
+"D2,D3",2,RED / POWER,Hubei KENTO Elec,KT-0603R,LED_SMD:LED_0603_1608Metric,C2286,Basic,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8763907065070653440
+F1,1,10 A,Littelfuse,0451010.MRL,Fuse:Fuse_Littelfuse-NANO2-451_453,C44479,Extended,https://www.littelfuse.com/assetdocs/fuse-451-and-453-datasheet?assetguid=533cd5cc-956c-4243-867f-6ab5a62f6ba1
+"FB1,FB2",2,600R @ 100MHz,Murata,BLM21PG601SN1D,Inductor_SMD:L_0805_2012Metric,C41556732,Extended,
+"J1,J2,J3,J4,J5",5,SERVO 1,Wurth Elektronik,61300311121,pcb_complete:Wurth_61300311121_1x03_P2.54mm_Drill1.25mm,C2915006,"Extended, public listing; confirm stock",https://www.we-online.com/components/products/datasheet/61300311121.pdf
+J7,1,SWD / 1.27 mm,Wurth Elektronik,62201021121,pcb_complete:Wurth_62201021121_2x05_P1.27mm_Drill0.75mm_StdPTH,C3202450,"Extended, public listing; confirm stock",https://www.we-online.com/components/products/datasheet/62201021121.pdf
+"J8,J9",2,M10G-5883 GPS,JST,BM04B-GHS-TBT(LF)(SN),Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical,C161692,Extended,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+L1,1,4.7uH,Bourns,SRP7050WA-4R7M,pcb_power:L_Bourns_SRP7050WA_7.9x7.3mm,C19947706,Extended,https://www.bourns.com/docs/product-datasheets/srp7050wa.pdf
+L2,1,4.7uH,Bourns,SRP4030FA-4R7M,pcb_power:L_Bourns_SRP4030FA_4.1x4.1mm,C6824569,Extended,https://www.bourns.com/docs/product-datasheets/srp4030fa.pdf
+Q2,1,DMP3010LK3-13,Diodes Incorporated,DMP3010LK3-13,Package_TO_SOT_SMD:TO-252-2,C154730,Extended,https://www.diodes.com/datasheet/download/DMP3010LK3.pdf
+"R1,R2,R9,R10,R26,R27,R28,R29,R30,R37,R38,R46,R47,R48,R54,R55",16,10k,UNI-ROYAL,0402WGF1002TCE,Resistor_SMD:R_0402_1005Metric,C25744,Basic,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8556212101498380288
+R5,1,56.2k,YAGEO,RT0603BRD0756K2L,Resistor_SMD:R_0603_1608Metric,C705784,Extended,https://www.yageogroup.com/content/datasheet/asset/file/pyu-rt_1-to-0-01_rohs_l
+R6,1,10k,YAGEO,RT0402BRD0710KL,Resistor_SMD:R_0402_1005Metric,C190095,Extended,https://yageogroup.com/component-documentation/download/specsheet/RT0402BRD0710KL
+"R11,R12,R13,R39,R40,R41,R42,R49,R50,R51",10,33,UNI-ROYAL,0402WGF330JTCE,"Resistor_SMD:R_0402_1005Metric, pcb_complete:R_0402_1005Metric_Compact",C25105,Basic,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706024418607104
+"R14,R15,R60,R61,R63,R64",6,100,UNI-ROYAL,0402WGF1000TCE,"Resistor_SMD:R_0402_1005Metric, pcb_complete:R_0402_1005Metric_Compact",C25076,Basic,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705907481001984
+"R16,R17,R32,R62,R65",5,47k,UNI-ROYAL,0402WGF4702TCE,Resistor_SMD:R_0402_1005Metric,C25792,Basic,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705927001427968
+"R18,R19,R20,R21",4,220,UNI-ROYAL,0402WGF2200TCE,"Resistor_SMD:R_0402_1005Metric, pcb_complete:R_0402_1005Metric_Compact",C25091,Basic,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705994546499584
+"R22,R23,R24,R25",4,470,UNI-ROYAL,0402WGF4700TCE,Resistor_SMD:R_0402_1005Metric,C25117,Basic,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705913233424384
+"R31,R36,R53,R57,R58,R59",6,1k,UNI-ROYAL,0402WGF1001TCE,"Resistor_SMD:R_0402_1005Metric, pcb_complete:R_0402_1005Metric_Compact",C11702,Basic,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705924167974912
+"R33,R43,R44,R45",4,100k,UNI-ROYAL,0402WGF1003TCE,Resistor_SMD:R_0402_1005Metric,C25741,Basic,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705919464263680
+R34,1,100k,YAGEO,RT0603BRD07100KL,Resistor_SMD:R_0603_1608Metric,C122538,Extended,https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD07100KL
+R35,1,22k,YAGEO,RT0603BRD0722KL,Resistor_SMD:R_0603_1608Metric,C469656,Extended,https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0722KL
+R52,1,10mOhm,Vishay Dale,WSL2512R0100FEA,Resistor_SMD:R_2512_6332Metric,C844901,Extended,
+R56,1,0,UNI-ROYAL,0402WGF0000TCE,Resistor_SMD:R_0402_1005Metric,C17168,Basic,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705904671227904
+R66,1,52.3k,YAGEO,RT0603BRD0752K3L,Resistor_SMD:R_0603_1608Metric,C861462,Extended,https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0752K3L
+R67,1,30.1k,YAGEO,RT0603BRD0730K1L,Resistor_SMD:R_0603_1608Metric,C705764,Extended,https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0730K1L
+"R68,R69",2,10,UNI-ROYAL,0603WAF100JT5E,Resistor_SMD:R_0603_1608Metric,C22859,Basic,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706149802991616
+SW1,1,RESET,E-Switch,TL3342F160QG,Button_Switch_SMD:SW_SPST_TL3342,C2886898,"Extended, public listing; confirm stock",https://configured-product-images.s3.amazonaws.com/2D/specs/TL3342F160QG.pdf
+U1,1,TPS73701DRBR,Texas Instruments,TPS73701DRBR,pcb_power:TI_DRB0008A_VSON-8_3x3mm_P0.65mm_EP1.5x1.75mm_ExternalVias,C129335,Extended,https://www.ti.com/lit/ds/symlink/tps737.pdf
+U2,1,STM32H743VIT6,STMicroelectronics,STM32H743VIT6,Package_QFP:LQFP-100_14x14mm_P0.5mm,C114409,Extended,https://www.st.com/resource/en/datasheet/stm32h743vi.pdf
+U3,1,TPS565201DDCR,Texas Instruments,TPS565201DDCR,Package_TO_SOT_SMD:TSOT-23-6,C327676,Extended,https://www.ti.com/lit/ds/symlink/tps565201.pdf
+U4,1,ICM-42670-L,TDK InvenSense,ICM-42670-L,Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y,C49073546,Extended,https://www.lcsc.com/datasheet/C49073546.pdf
+U5,1,74AHCT125T14-13,Diodes Incorporated,74AHCT125T14-13,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,C176917,Extended,https://www.diodes.com/datasheet/download/74AHCT125.pdf
+U6,1,AP63205WU-7,Diodes Incorporated,AP63205WU-7,Package_TO_SOT_SMD:TSOT-23-6,C2071056,"Extended, public listing; confirm stock",https://www.diodes.com/datasheet/download/AP63200-AP63201-AP63203-AP63205.pdf
+U7,1,ADXL345BCCZ-RL7,Analog Devices,ADXL345BCCZ-RL7,Package_LGA:LGA-14_3x5mm_P0.8mm_LayoutBorder1x6y,C9667,Extended,https://www.analog.com/media/en/technical-documentation/data-sheets/adxl345.pdf
+U8,1,BMP585,Bosch Sensortec,BMP585,pcb_complete:Bosch_BMP585_LSGA8_3.25x3.25mm,C18184976,Extended,https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmp585-ds003.pdf
+U9,1,W25Q128JVSIQ,Winbond Electronics,W25Q128JVSIQ,Package_SO:SOIC-8_5.3x5.3mm_P1.27mm,C97521,Basic,https://www.winbond.com/hq/product/code-storage-flash-memory/serial-nor-flash/?__locale=en&partNo=W25Q128JV
+U10,1,INA180A1IDBVR,Texas Instruments,INA180A1IDBVR,Package_TO_SOT_SMD:SOT-23-5,C122228,Extended,https://www.ti.com/lit/ds/symlink/ina180.pdf
+U11,1,SN74LVC1G32DBVR,Texas Instruments,SN74LVC1G32DBVR,Package_TO_SOT_SMD:SOT-23-5,C10096,Extended,https://www.ti.com/lit/ds/symlink/sn74lvc1g32.pdf
+U12,1,SN74AHCT1G14DBVR,Texas Instruments,SN74AHCT1G14DBVR,Package_TO_SOT_SMD:SOT-23-5,C55250,Extended,https://www.ti.com/lit/ds/symlink/sn74ahct1g14.pdf
+Y1,1,8 MHz / CL 8pF,ECS Inc.,ECS-80-8-33-JEN-TR3,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,,Procurement review,https://ecsxtal.com/store/pdf/ecx-32.pdf

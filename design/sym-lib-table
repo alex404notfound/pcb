@@ -1,0 +1,20 @@
+(sym_lib_table (version 7)
+(lib (name "Device") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym") (options "") (descr "KiCad standard library"))
+(lib (name "power") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/power.kicad_sym") (options "") (descr "KiCad standard library"))
+(lib (name "MCU_ST_STM32H7") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/MCU_ST_STM32H7.kicad_sym") (options "") (descr "KiCad standard library"))
+(lib (name "pcb_power") (type "KiCad") (uri "${KIPRJMOD}/symbols/pcb_power.kicad_sym") (options "") (descr "Project power parts; verified against TI datasheet"))
+
+(lib (name "Connector_Generic") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym") (options "") (descr "KiCad standard library"))
+(lib (name "Transistor_BJT") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Transistor_BJT.kicad_sym") (options "") (descr "KiCad standard library"))
+(lib (name "pcb_interfaces") (type "KiCad") (uri "${KIPRJMOD}/symbols/pcb_interfaces.kicad_sym") (options "") (descr "ICM-42688-P and AHCT125 verified manufacturer pinouts"))
+
+(lib (name "Regulator_Switching") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Regulator_Switching.kicad_sym") (options "") (descr "KiCad standard library"))
+(lib (name "Amplifier_Current") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Amplifier_Current.kicad_sym") (options "") (descr "KiCad standard library"))
+(lib (name "Memory_Flash") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Memory_Flash.kicad_sym") (options "") (descr "KiCad standard library"))
+(lib (name "Connector") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym") (options "") (descr "KiCad standard library"))
+(lib (name "Switch") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Switch.kicad_sym") (options "") (descr "KiCad standard library"))
+(lib (name "Jumper") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Jumper.kicad_sym") (options "") (descr "KiCad standard library"))
+(lib (name "pcb_complete") (type "KiCad") (uri "${KIPRJMOD}/symbols/pcb_complete.kicad_sym") (options "") (descr "Verified project-specific parts"))
+
+(lib (name "74xGxx") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/74xGxx.kicad_sym") (options "") (descr "KiCad standard single-gate logic"))
+)
