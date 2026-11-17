@@ -6,6 +6,7 @@
 !/gerbers/
 !/bom/
 !/images/
+!/schematics/
 
 # Allow only design source and its libraries.
 /design/**
@@ -31,6 +32,8 @@
 /images/**
 !/images/board-top.png
 !/images/board-bottom.png
+/schematics/**
+!/schematics/*.pdf
 
 # Editor, OS and backup files are never part of the release.
 **/.DS_Store

@@ -18,6 +18,7 @@ A compact STM32H743-based flight-computer PCB with motion and pressure sensing, 
 | Path | Contents |
 | --- | --- |
 | [design/](design/) | KiCad project, PCB, eight schematic sheets and project symbol/footprint libraries |
+| [schematics/](schematics/) | Eight single-page PDFs, one for each schematic sheet |
 | [gerbers/](gerbers/) | Gerbers, plated/non-plated drills, fabrication job and IPC-D-356 test netlist |
 | [bom/BOM.csv](bom/BOM.csv) | 158 purchased parts grouped into 53 manufacturer part numbers |
 | [images/](images/) | Front and rear CAD renders |
