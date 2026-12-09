@@ -1,5 +1,5 @@
 (kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "54d5f843-48af-52c0-bce5-ed80c94bcd0e") (paper "A3")
-  (title_block (title "Programming, crystal, GPS and ELRS") (date "2026-11-05") (rev "O-PCB2") (comment 1 "Standard fabrication revision - hardware qualification pending"))
+  (title_block (title "Programming, crystal, GPS and ELRS") (date "2026-11-23") (rev "O-PCB2-D") (comment 1 "Fabrication hold - see project review notes"))
   (lib_symbols (symbol "Connector:Conn_ARM_JTAG_SWD_10"
 		(pin_names
 			(offset 1.016)
@@ -2849,7 +2849,7 @@
 ) (text "PROGRAMMING, CLOCK AND GPS / RECEIVER" (at 20.32 20.32 0) (effects (font (size 2.2 2.2) (bold yes)) (justify left top)) (uuid "de9d283a-5d32-5766-b51a-1a74fa5987ef")) (text "3.3 V logic on every UART. GPS and ELRS receive filtered 5 V power." (at 20.32 29.21 0) (effects (font (size 1.5 1.5) ) (justify left top)) (uuid "10ee036d-4765-5e7f-90b2-c9be77cf5e25")) (symbol (lib_id "pcb_complete:SWD_Header_10") (at 63.5 78.74 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c8f6eaa0-8657-5497-acf6-3bbf57d9ea4e")
 (property "Reference" "J7" (at 25.4 43.18 0)  (effects (font (size 1.27 1.27)) (justify left)))
 (property "Value" "SWD / 1.27 mm" (at 25.4 46.99 0)  (effects (font (size 1.27 1.27)) (justify left)))
-(property "Footprint" "pcb_complete:Wurth_62201021121_2x05_P1.27mm_Drill0.75mm_StdPTH" (at 63.5 78.74 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "pcb_complete:Wurth_62201021121_2x05_P1.27mm_Drill0.65mm_StdPTH" (at 63.5 78.74 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
 (property "Datasheet" "https://www.we-online.com/components/products/datasheet/62201021121.pdf" (at 63.5 78.74 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
 (property "MPN" "62201021121" (at 63.5 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
 (property "Manufacturer" "Wurth Elektronik" (at 63.5 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
@@ -2941,7 +2941,7 @@
 (property "Footprint" "" (at 157.48 62.23 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
 (property "Datasheet" "" (at 157.48 62.23 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
 (pin "1" (uuid "2942cbc5-a644-5f29-9071-dd39f9fd4ffd"))
-(instances (project "pcb" (path "/f396081e-3387-409f-bb67-2d28e906346e/3269acc5-7e20-5249-855c-c906eac82d73" (reference "#PWR17544") (unit 1))))) (wire (pts (xy 157.48 74.93) (xy 157.48 80.01)) (stroke (width 0) (type default)) (uuid "0133554f-0539-563d-ad5b-5fb7e59fde30")) (global_label "SWCLK" (shape bidirectional) (at 157.48 80.01 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f5e7dd1c-7e08-54d9-ac9a-1e527efbd7f2")) (text "J7.1 is voltage reference only; power the board separately.\nRemove header pin 7 if required by a keyed SWD cable.\nSWD programs firmware; J5 UART supports debug / INAV MSP." (at 25.4 114.3 0) (effects (font (size 1.27 1.27) ) (justify left top)) (uuid "55fcd894-84f4-5359-8cdd-6adf6826854c")) (text "8 MHz MCU CLOCK" (at 208.28 43.18 0) (effects (font (size 1.5 1.5) (bold yes)) (justify left top)) (uuid "8298613f-1580-5601-a0ba-aa33285266b1")) (symbol (lib_id "Device:Crystal_GND24") (at 269.24 73.66 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "378994d5-aee9-515e-a8a3-1eda28655d8e")
+(instances (project "pcb" (path "/f396081e-3387-409f-bb67-2d28e906346e/3269acc5-7e20-5249-855c-c906eac82d73" (reference "#PWR17544") (unit 1))))) (wire (pts (xy 157.48 74.93) (xy 157.48 80.01)) (stroke (width 0) (type default)) (uuid "0133554f-0539-563d-ad5b-5fb7e59fde30")) (global_label "SWCLK" (shape bidirectional) (at 157.48 80.01 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f5e7dd1c-7e08-54d9-ac9a-1e527efbd7f2")) (text "J7.1 is voltage reference only; power the board separately.\nUnshrouded J7: remove pin 7 before fitting. Solder nine pins.\nSWD programs firmware; J5 UART supports debug / INAV MSP." (at 25.4 114.3 0) (effects (font (size 1.27 1.27) ) (justify left top)) (uuid "55fcd894-84f4-5359-8cdd-6adf6826854c")) (text "8 MHz MCU CLOCK" (at 208.28 43.18 0) (effects (font (size 1.5 1.5) (bold yes)) (justify left top)) (uuid "8298613f-1580-5601-a0ba-aa33285266b1")) (symbol (lib_id "Device:Crystal_GND24") (at 269.24 73.66 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "378994d5-aee9-515e-a8a3-1eda28655d8e")
 (property "Reference" "Y1" (at 256.54 60.96 0)  (effects (font (size 1.27 1.27)) (justify left)))
 (property "Value" "8 MHz / CL 8pF" (at 256.54 64.77 0)  (effects (font (size 1.27 1.27)) (justify left)))
 (property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm" (at 269.24 73.66 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))

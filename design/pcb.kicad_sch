@@ -4,7 +4,7 @@
 	(generator_version "10.0")
 	(uuid "f396081e-3387-409f-bb67-2d28e906346e")
 	(paper "A3")
-	(title_block (title "STM32H743 MCU power and interface map") (date "2026-11-05") (rev "O-PCB2") (comment 1 "Standard fabrication revision - hardware qualification pending"))
+	(title_block (title "STM32H743 MCU power and interface map") (date "2026-11-23") (rev "O-PCB2-D") (comment 1 "Fabrication hold - see project review notes"))
 	(lib_symbols
 		(symbol "Device:C"
 			(pin_numbers

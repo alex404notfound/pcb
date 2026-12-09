@@ -9,8 +9,9 @@
 	(paper "A4")
 	(title_block
 		(title "49.8 mm H743 controller")
-		(date "2026-11-05")
-		(rev "O-PCB2")
+		(date "2026-11-23")
+		(rev "O-PCB2-D")
+		(comment 1 "Fabrication hold - sensor layout review pending")
 	)
 	(layers
 		(0 "F.Cu" signal)
@@ -4251,7 +4252,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF / 25V"
+		(property "Value" "100nF / 50V"
 			(at 0 1.16 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10650,7 +10651,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "All-nylon M2 hardware on both faces. H1 borders unfused J6 battery positive."
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21900,7 +21901,7 @@
 				)
 			)
 		)
-		(property "Wire" "18 AWG stranded; external strain relief"
+		(property "Wire" "18 AWG stranded with external strain relief. Use all-nylon mounting hardware at H1."
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -33712,12 +33713,12 @@
 			)
 		)
 	)
-	(footprint "pcb_complete:Wurth_62201021121_2x05_P1.27mm_Drill0.75mm_StdPTH"
+	(footprint "pcb_complete:Wurth_62201021121_2x05_P1.27mm_Drill0.65mm_StdPTH"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "b172808c-aa59-4764-b0c7-b73bc5b8d978")
 		(at 40.6 40.5)
-		(descr "Through hole straight pin header, 2x05, 1.27mm pitch, double rows")
+		(descr "Unshrouded 2x5 SWD header, 1.27 mm pitch. Finished holes 0.65 +/-0.05 mm per Wurth 62201021121.")
 		(tags "Through hole pin header THT 2x05 1.27mm double row")
 		(property "Reference" "J7"
 			(at 0 -1.8 0)
@@ -33994,7 +33995,7 @@
 		(pad "1" thru_hole rect
 			(at 0 0)
 			(size 1.12 1.12)
-			(drill 0.75)
+			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+3V3")
@@ -34005,7 +34006,7 @@
 		(pad "2" thru_hole circle
 			(at 1.27 0)
 			(size 1.12 1.12)
-			(drill 0.75)
+			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "SWDIO")
@@ -34016,7 +34017,7 @@
 		(pad "3" thru_hole circle
 			(at 0 1.27)
 			(size 1.12 1.12)
-			(drill 0.75)
+			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -34027,7 +34028,7 @@
 		(pad "4" thru_hole circle
 			(at 1.27 1.27)
 			(size 1.12 1.12)
-			(drill 0.75)
+			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "SWCLK")
@@ -34038,7 +34039,7 @@
 		(pad "5" thru_hole circle
 			(at 0 2.54)
 			(size 1.12 1.12)
-			(drill 0.75)
+			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -34049,7 +34050,7 @@
 		(pad "6" thru_hole circle
 			(at 1.27 2.54)
 			(size 1.12 1.12)
-			(drill 0.75)
+			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "SWO")
@@ -34060,7 +34061,7 @@
 		(pad "7" thru_hole circle
 			(at 0 3.81)
 			(size 1.12 1.12)
-			(drill 0.75)
+			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J7-KEY-Pad7)")
@@ -34071,7 +34072,7 @@
 		(pad "8" thru_hole circle
 			(at 1.27 3.81)
 			(size 1.12 1.12)
-			(drill 0.75)
+			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J7-NC{slash}TDI-Pad8)")
@@ -34082,7 +34083,7 @@
 		(pad "9" thru_hole circle
 			(at 0 5.08)
 			(size 1.12 1.12)
-			(drill 0.75)
+			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -34093,7 +34094,7 @@
 		(pad "10" thru_hole circle
 			(at 1.27 5.08)
 			(size 1.12 1.12)
-			(drill 0.75)
+			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "NRST")

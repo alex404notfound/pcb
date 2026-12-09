@@ -27,8 +27,10 @@
 !/gerbers/*.gbrjob
 !/gerbers/*.drl
 !/gerbers/*.d356
+!/gerbers/README.md
 /bom/**
 !/bom/BOM.csv
+!/bom/RFQ.md
 /images/**
 !/images/board-top.png
 !/images/board-bottom.png

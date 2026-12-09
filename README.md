@@ -1,6 +1,8 @@
 # H743 Flight Controller — O-PCB2
 
-A compact STM32H743-based flight-computer PCB with motion and pressure sensing, onboard logging, GPS/ELRS connections and four servo PWM outputs. This repository contains only the latest hardware release, **O-PCB2 (November 5, 2026)**.
+**Fabrication hold, November 23, 2026.** The working board in `design/` is **O-PCB2-D**. The U4 and U8 package layouts still require hardware review. The November 5 Gerbers, drills and ZIPs represent the earlier O-PCB2 board and contain the old J7 hole size. Do not order from those files.
+
+This STM32H743 board includes motion and pressure sensing, onboard logging, GPS/ELRS connections and four servo PWM outputs. The [draft RFQ and assembly notes](bom/RFQ.md) record the mounting hardware, header configuration and order quantities for this review.
 
 | Front | Rear pin guide |
 | :---: | :---: |
@@ -19,7 +21,7 @@ A compact STM32H743-based flight-computer PCB with motion and pressure sensing, 
 | --- | --- |
 | [design/](design/) | KiCad project, PCB, eight schematic sheets and project symbol/footprint libraries |
 | [schematics/](schematics/) | Eight single-page PDFs, one for each schematic sheet |
-| [gerbers/](gerbers/) | Gerbers, plated/non-plated drills, fabrication job and IPC-D-356 test netlist |
+| [gerbers/](gerbers/) | Archived November 5 manufacturing data |
 | [bom/BOM.csv](bom/BOM.csv) | 158 purchased parts grouped into 53 manufacturer part numbers |
 | [images/](images/) | Front and rear CAD renders |
 
@@ -29,4 +31,4 @@ Open [design/pcb.kicad_pro](design/pcb.kicad_pro) in **KiCad 10** with its stand
 
 Supply **6.5–8.7 V at J6**, maintaining at least 6.3 V on the protected battery rail under load. The servo converter is a buck regulator; it cannot boost a low battery. `SERVOS_EN` disables PWM signals while servo power remains energized.
 
-This is prototype hardware. CAD rule and schematic/PCB parity checks pass; assembled-board load, thermal and flight validation remain pending. Firmware is not included. External modules, servos, battery and harnesses are separate.
+The November 5 CAD results apply to the archived board. The working revision has no new KiCad design-check results. Assembled-board load, temperature and functional performance remain unverified.

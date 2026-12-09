@@ -1,5 +1,5 @@
 (kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "5f90b9cc-33f2-56c6-a497-f1058cda7a68") (paper "A3")
-  (title_block (title "Battery solder input and 5 V avionics") (date "2026-11-05") (rev "O-PCB2") (comment 1 "Standard fabrication revision - hardware qualification pending"))
+  (title_block (title "Battery solder input and 5 V avionics") (date "2026-11-23") (rev "O-PCB2-D") (comment 1 "Fabrication hold - see project review notes"))
   (lib_symbols (symbol "Connector_Generic:Conn_01x02"
 		(pin_names
 			(offset 1.016)
@@ -1974,7 +1974,7 @@
 (property "Footprint" "pcb_complete:Battery_WirePads_2x_D2mm_P7mm" (at 48.26 68.58 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
 (property "Datasheet" "" (at 48.26 68.58 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
 (property "Pinout" "1 BAT+; 2 BAT- / GND" (at 48.26 68.58 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
-(property "Wire" "18 AWG stranded; external strain relief" (at 48.26 68.58 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Wire" "18 AWG stranded with external strain relief. Use all-nylon mounting hardware at H1." (at 48.26 68.58 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
 (property "Assembly" "PCB feature; no purchased component" (at 48.26 68.58 0) (hide yes) (effects (font (size 1.27 1.27))))
 (pin "1" (uuid "cc17b42a-7d94-528c-b699-ad9d12363075"))
 (pin "2" (uuid "5cebfce4-4518-5ea7-b50b-a218924f4493"))
@@ -2047,7 +2047,7 @@
 (property "Footprint" "" (at 208.28 95.25 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
 (property "Datasheet" "" (at 208.28 95.25 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
 (pin "1" (uuid "ff13afc8-2bad-5ecc-aa09-fa94271cf924"))
-(instances (project "pcb" (path "/f396081e-3387-409f-bb67-2d28e906346e/75c44129-ebc5-53cc-86ca-60d26c23564d" (reference "#PWR15042") (unit 1))))) (text "Q2 blocks a reversed battery. Drain = fused battery; source = protected rail.\nF1 protects the wiring; it is not a battery charger or cell-balancing circuit.\nKeep the input path short and wide; retain the battery lead mechanically." (at 25.4 119.38 0) (effects (font (size 1.27 1.27) ) (justify left top)) (uuid "f7415d10-cd6b-51b4-9105-7fa4325946b0")) (text "5 V BUCK CONVERTER" (at 25.4 144.78 0) (effects (font (size 1.6 1.6) (bold yes)) (justify left top)) (uuid "1926db83-2e57-5b4c-b218-f0d49efd07e9")) (symbol (lib_id "Regulator_Switching:AP63205WU") (at 132.08 187.96 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2cb1d637-6849-5cb1-92ca-ca17af175eed")
+(instances (project "pcb" (path "/f396081e-3387-409f-bb67-2d28e906346e/75c44129-ebc5-53cc-86ca-60d26c23564d" (reference "#PWR15042") (unit 1))))) (text "Q2 blocks a reversed battery. Drain = fused battery; source = protected rail.\nF1 protects the wiring; it is not a battery charger or cell-balancing circuit.\nKeep the input path short and wide; retain the battery lead mechanically.\nH1 beside J6 BAT+: use an all-nylon M2 screw, spacer and washers on both faces." (at 25.4 119.38 0) (effects (font (size 1.27 1.27) ) (justify left top)) (uuid "f7415d10-cd6b-51b4-9105-7fa4325946b0")) (text "5 V BUCK CONVERTER" (at 25.4 144.78 0) (effects (font (size 1.6 1.6) (bold yes)) (justify left top)) (uuid "1926db83-2e57-5b4c-b218-f0d49efd07e9")) (symbol (lib_id "Regulator_Switching:AP63205WU") (at 132.08 187.96 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2cb1d637-6849-5cb1-92ca-ca17af175eed")
 (property "Reference" "U6" (at 124.46 171.45 0)  (effects (font (size 1.27 1.27)) (justify left)))
 (property "Value" "AP63205WU-7" (at 124.46 175.26 0)  (effects (font (size 1.27 1.27)) (justify left)))
 (property "Footprint" "Package_TO_SOT_SMD:TSOT-23-6" (at 132.08 187.96 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))

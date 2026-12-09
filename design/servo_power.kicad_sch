@@ -6,8 +6,9 @@
 	(paper "A3")
 	(title_block
 		(title "5 V servo buck supply - budget revision")
-		(date "2026-11-05")
-		(rev "O-PCB2")
+		(date "2026-11-23")
+		(rev "O-PCB2-D")
+		(comment 1 "Fabrication hold - see project review notes")
 	)
 	(lib_symbols
 		(symbol "Device:C"
@@ -1937,7 +1938,7 @@
 					(size 1.27 1.27)
 				) (justify left))
 		)
-		(property "Value" "100nF / 25V"
+		(property "Value" "100nF / 50V"
 			(at 207.2 116.3 0)
 			(effects
 				(font
